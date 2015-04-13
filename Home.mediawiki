@@ -1,0 +1,4 @@
+== wie man den Kram hier bedeint ==
+# Im Webstore auf runterladen klicken
+# Die entsprechenden Foren als CSV einfügen
+# Den Button oben im Browser klicken, um Themen zu sehen
